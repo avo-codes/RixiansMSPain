@@ -10,7 +10,8 @@ public class AncientBigPortraitPatch
     {
     if (MyModConfig.UseSimpleMode) return;
     if (!MyModConfig.MakeEverythingAncient) return;
-
+#nullable disable
     texture = __instance.Model.Portrait;
+#nullable enable
     }
 }
