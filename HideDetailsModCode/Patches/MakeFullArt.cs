@@ -120,7 +120,7 @@ public class MakeFullArt
                 // Card Shape Mask
                 ____canvasGroupMaskMaterial ??=
                     PreloadManager.Cache.GetMaterial("res://HideDetailsMod/scenes/cards/no_border_material.tres");
-                ____portraitCanvasGroup.Material = ____canvasGroupMaskMaterial;
+                ____portraitCanvasGroup.Material = null; //____canvasGroupMaskMaterial;
             }
             catch (Exception err)
             {
