@@ -118,8 +118,8 @@ public class MakeFullArt
                 ____ancientTextBg.Visible = !MyModConfig.HideDescription;
 
                 // Card Shape Mask
-                ____canvasGroupMaskMaterial ??=
-                    PreloadManager.Cache.GetMaterial("res://HideDetailsMod/scenes/cards/no_border_material.tres");
+                //____canvasGroupMaskMaterial ??=
+                //    PreloadManager.Cache.GetMaterial("res://HideDetailsMod/scenes/cards/no_border_material.tres");
                 ____portraitCanvasGroup.Material = null; //____canvasGroupMaskMaterial;
             }
             catch (Exception err)
