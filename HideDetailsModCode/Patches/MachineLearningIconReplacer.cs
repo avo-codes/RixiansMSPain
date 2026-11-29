@@ -12,7 +12,6 @@ public class MachineLearningIconReplacer
 {
 
 static readonly string ML_Path = "res://HideDetailsMod/images/atlases/card_atlas.sprites/power/machine_learning_power.tres";
-static readonly string ML_Big_Path = "res://HideDetailsMod/artist_assets/power/machine_learning_power.png";
     
     public static void Postfix(PowerModel ____model, TextureRect ____icon)
     {
