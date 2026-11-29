@@ -2,6 +2,15 @@
 
 All notable changes to this project will be documented in this file.
 
+## [v0.3.11-canary] - 2026-11-29 - RC1
+- reverted shader masking
+- re-mask animated cards
+- fixed synchonize tracking totel, not unique orbs
+-  fixed claw 18 nit showing up
+- add more sfx voicelines
+- Machine Lerning power icon replaced
+- added new event cards
+
 ## [v0.3.10-canary] - 2026-11-27
 
 - improved sfx config & user-experience
