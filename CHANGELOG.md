@@ -2,11 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
-## [v0.3.12-canary] - 2026-11-29 - RC2
+## [v0.3.12-canary] - 2026-11-30 - RC2
 
 - fixed clipping with some cards
 - fixed claw order and rotation
-- fixes dowsing
+- fixed dowsing
+- AFO message
 
 ## [v0.3.11-canary] - 2026-11-29 - RC1
 

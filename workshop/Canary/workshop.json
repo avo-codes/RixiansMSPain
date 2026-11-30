@@ -2,7 +2,7 @@
   "title": "Rixian's MSPain (Canary) (Not stalled)",
   "description": "Playtest version of 'Rixian's MSPain'",
   "visibility": "unlisted",
-  "changeNote": "Event cards, bugfixes and SFX - RC1",
+  "changeNote": "Some Art and Fixes - RC2",
   "tags": [],
   "dependencies": [3737335127],
   "minBranch": "public-beta",
