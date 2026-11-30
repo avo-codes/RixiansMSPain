@@ -1,8 +1,10 @@
 using MegaCrit.Sts2.Core.Entities.Cards;
+using MegaCrit.Sts2.Core.Logging;
 using MegaCrit.Sts2.Core.Models.Cards;
 namespace HideDetailsMod.HideDetailsModCode.AlternateArts.Cards;
 
-public class DowsingArt : AlternateCardArt<Dowsing>
+public class DowsingArt{}
+/*  : AlternateCardArt<Dowsing>
 {
     static CardImg Remains1 { get; } = new("quest/dowsing_1");
     static CardImg Remains2 { get; } = new("quest/dowsing_2");
@@ -12,7 +14,9 @@ public class DowsingArt : AlternateCardArt<Dowsing>
 
     public override CardImg? Get(Dowsing card)
     {
-        var remaining = Math.Clamp(5 - card.RoomsEntered, 1, 5);
+        var remaining = card.RoomsEntered;
+        Log.Warn(remaining.ToString());
+        Log.Warn("Dowsing");
         return remaining switch
         {
             1 => Remains1,
@@ -24,3 +28,4 @@ public class DowsingArt : AlternateCardArt<Dowsing>
         };
     }
 }
+ */

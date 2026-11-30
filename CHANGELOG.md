@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [v0.4.0-canary] - 2026-11-30
+
+- full release of Defect!
+- compatibility with v0.114.0
+- new event cards
+
 ## [v0.3.12-canary] - 2026-11-30 - RC2
 
 - fixed clipping with some cards

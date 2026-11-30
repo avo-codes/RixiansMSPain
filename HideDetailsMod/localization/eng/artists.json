@@ -545,7 +545,7 @@
     "silent.bullet_time":  "skyspider59",
     "silent.burst":  "themaskereade",
     "silent.calculated_gamble":  "trixy72_",
-    "silent.calculated_gamble.sfx" : "trixy72_",
+    "silent.calculated_gamble.sfx":  "trixy72_",
     "silent.calculated_gamble_no_draw":  "trixy72_",
     "silent.calculated_gamble_no_draw_plus":  "trixy72_",
     "silent.calculated_gamble_plus":  "trixy72_",
@@ -682,5 +682,7 @@
     "event.mighty_shield":  "fraicheflamme",
     "power.machine_learning_power":  ".ignore",
     "colorless.my_shinies":  "maeve451",
-    "necrobinder.devour_life":  "deemeeart"
+    "necrobinder.devour_life":  "deemeeart",
+    "token.amnesia":  "rixian",
+    "event.mighty_weapon":  "juliee28"
 }
