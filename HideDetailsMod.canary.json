@@ -1,12 +1,12 @@
 {
   "id": "HideDetailsMod",
   "name": "Rixian's MSPain (Canary)",
-  "author": "TekExplorer & Rixian",
+  "author": "Avo & Rixian",
   "description": "A Redrawn cards project",
-  "version": "v0.3.6",
+  "version": "v0.4.0",
   "has_pck": true,
   "has_dll": true,
   "dependencies": [{ "id": "BaseLib" }],
-  "min_game_version": "0.107.0",
+  "min_game_version": "0.114.0",
   "affects_gameplay": false
 }

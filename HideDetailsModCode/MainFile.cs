@@ -28,7 +28,7 @@ public partial class MainFile : Node
     public static AutoModAudio Audio { get; } = new("res://HideDetailsMod/audio");
 #if DEBUG 
     public static bool DefectSetActive => true;
-    public static bool IroncladSetActive => true;
+    public static bool IroncladSetActive => false;
 #elif CANARY
     public static bool DefectSetActive => Mod.version?.Minor >= 3;
     public static bool IroncladSetActive => Mod.version?.Minor >= 4;
@@ -96,7 +96,12 @@ public partial class MainFile : Node
             await Task.Delay(1);
             var artistsTable = LocManager.Instance.GetTable("artists");
             var artistKeys = artistsTable.Keys.Where(k => !k.StartsWith('.') && k.Count(".") == 1);
-            var artistUsernames = artistKeys.Select(artistsTable.GetRawText).ToHashSet().Select(usrname => LocString.GetIfExists("usernames", usrname)?.GetRawText() ?? usrname);
+            var artistUsernames = artistKeys.Select(artistsTable.GetRawText).ToHashSet().Select(usrname =>
+            {
+                if (usrname.StartsWith(".")) return null;
+                return LocString.GetIfExists("usernames", usrname)?.GetRawText() ?? usrname;
+                
+                });
 
             var creditsDict = new Dictionary<string, string>
             {
@@ -105,8 +110,9 @@ public partial class MainFile : Node
                 ["HIDEDETAILSMOD-TEAM.header"] = "Team",
                 ["HIDEDETAILSMOD-TEAM.names"] = string.Join('\n', [
                     "Certified Cat Boi||Rixian",
-                    "Lead Developer||TekExplorer",
-                    "Unpaid Intern||Fiddlah",
+                    "Lead Developer||Avo",
+                    "Assistant Developer||Textures",
+                    "Original Developer||TekExplorer",
                     "Artist Wrangler||Helios",
                     "Art Collector||an_gun"
                 ]),

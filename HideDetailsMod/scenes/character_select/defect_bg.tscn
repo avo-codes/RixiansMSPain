@@ -1,4 +1,4 @@
-[gd_scene load_steps=12 format=3 ]
+[gd_scene load_steps=13 format=3 uid="uid://du7hcqig44lh6"]
 
 [ext_resource type="Texture2D" path="res://HideDetailsMod/images/character_select/defect/DEFECT-BACKGROUND.png" id="1_aueyx"]
 [ext_resource type="Texture2D" path="res://HideDetailsMod/images/character_select/defect/DEFECT - SIGNATURE.png" id="2_4vuig"]
@@ -10,6 +10,7 @@
 [ext_resource type="Texture2D" path="res://HideDetailsMod/images/character_select/defect/DEFECT - DARK ORB.png" id="8_qeglf"]
 [ext_resource type="Texture2D" path="res://HideDetailsMod/images/character_select/defect/DEFECT - GLASS ORB.png" id="9_k25tb"]
 [ext_resource type="Texture2D" path="res://HideDetailsMod/images/character_select/defect/DEFECT - PLASMA ORB.png" id="10_1nhjq"]
+[ext_resource type="Script" path="res://HideDetailsModCode/Scenes/CharacterSelect/DefectBg.cs" id="makememiku"]
 
 [sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_l84cy"]
 
@@ -28,6 +29,7 @@ offset_bottom = 679.0
 grow_horizontal = 2
 grow_vertical = 2
 pivot_offset = Vector2(1280, 600)
+script = ExtResource("makememiku")
 
 [node name="Background" type="TextureRect" parent="."]
 layout_mode = 0
@@ -55,11 +57,29 @@ offset_right = 298.0
 offset_bottom = 64.0
 uri = "https://www.instagram.com/billieihak.art/"
 
+[node name="Stars2" type="TextureRect" parent="InstaArt"]
+layout_mode = 0
+offset_left = -21.0
+offset_top = -941.0
+offset_right = 1931.0
+offset_bottom = -120.0
+texture = ExtResource("5_v4gs8")
+expand_mode = 3
+
 [node name="TextureRect" type="TextureRect" parent="."]
 layout_mode = 0
 offset_left = 64.0
 offset_right = 104.0
 offset_bottom = 40.0
+
+[node name="Stars" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 140.0
+offset_top = -31.0
+offset_right = 2012.0
+offset_bottom = 1033.0
+texture = ExtResource("4_gwsr0")
+expand_mode = 2
 
 [node name="MagicalGirl" type="TextureRect" parent="."]
 process_mode = 4
@@ -71,64 +91,57 @@ offset_bottom = 1037.0
 texture = ExtResource("3_cv5jk")
 expand_mode = 2
 
-[node name="Stars" type="TextureRect" parent="."]
-layout_mode = 0
-offset_left = 136.0
-offset_top = -19.0
-offset_right = 2008.0
-offset_bottom = 1045.0
-texture = ExtResource("4_gwsr0")
-expand_mode = 2
-
-[node name="Stars2" type="TextureRect" parent="."]
-layout_mode = 0
-offset_left = 64.0
-offset_right = 2016.0
-offset_bottom = 821.0
-texture = ExtResource("5_v4gs8")
-expand_mode = 3
-
 [node name="Lightning" type="TextureRect" parent="."]
+unique_name_in_owner = true
 layout_mode = 0
-offset_left = 552.0
-offset_top = -35.0
-offset_right = 791.42444
-offset_bottom = 205.0
+offset_left = 724.0
+offset_top = -24.0
+offset_right = 963.42444
+offset_bottom = 180.0
 texture = ExtResource("6_dilj5")
 expand_mode = 3
+stretch_mode = 5
 
 [node name="Frost" type="TextureRect" parent="."]
+unique_name_in_owner = true
 layout_mode = 0
-offset_left = 880.0
-offset_top = -75.0
-offset_right = 1210.9961
-offset_bottom = 194.0
+offset_left = 1153.0
+offset_top = -71.0
+offset_right = 1483.9961
+offset_bottom = 158.0
 texture = ExtResource("7_uev1e")
 expand_mode = 3
+stretch_mode = 5
 
 [node name="Darkness" type="TextureRect" parent="."]
+unique_name_in_owner = true
 layout_mode = 0
-offset_left = 320.0
-offset_top = 677.0
-offset_right = 535.482
-offset_bottom = 893.0
+offset_left = 258.0
+offset_top = 758.0
+offset_right = 473.482
+offset_bottom = 933.0
 texture = ExtResource("8_qeglf")
 expand_mode = 3
+stretch_mode = 5
 
 [node name="Glass" type="TextureRect" parent="."]
+unique_name_in_owner = true
 layout_mode = 0
-offset_left = 184.0
-offset_top = 453.0
-offset_right = 383.5204
-offset_bottom = 653.0
+offset_left = 177.0
+offset_top = 441.0
+offset_right = 376.5204
+offset_bottom = 623.0
 texture = ExtResource("9_k25tb")
 expand_mode = 3
+stretch_mode = 5
 
 [node name="Plasma" type="TextureRect" parent="."]
+unique_name_in_owner = true
 layout_mode = 0
-offset_left = 264.0
-offset_top = 109.0
-offset_right = 493.48917
-offset_bottom = 341.0
+offset_left = 342.0
+offset_top = 142.0
+offset_right = 571.48914
+offset_bottom = 347.0
 texture = ExtResource("10_1nhjq")
 expand_mode = 3
+stretch_mode = 5

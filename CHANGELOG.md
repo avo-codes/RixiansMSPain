@@ -2,6 +2,52 @@
 
 All notable changes to this project will be documented in this file.
 
+## [v0.4.0-canary] - 2026-11-30
+
+- full release of Defect!
+- compatibility with v0.114.0
+- new event cards
+
+## [v0.3.12-canary] - 2026-11-30 - RC2
+
+- fixed clipping with some cards
+- fixed claw order and rotation
+- fixed dowsing
+- AFO message
+
+## [v0.3.11-canary] - 2026-11-29 - RC1
+
+- reverted shader masking
+- re-mask animated cards
+- fixed synchonize tracking totel, not unique orbs
+-  fixed claw 18 nit showing up
+- add more sfx voicelines
+- Machine Lerning power icon replaced
+- added new event cards
+
+## [v0.3.10-canary] - 2026-11-27
+
+- improved sfx config & user-experience
+- finalized defect character select screen
+- added more assets
+
+## [v0.3.9-canary] - 2026-11-25
+
+- fixed multiple compatibility issues with v0.113.x
+- added more conditional card art
+- added more sfx
+- removed lingering unused assets
+
+## [v0.3.8-canary] - 2026-11-18
+
+- Restore compatibility with new game versionn (v0.113)
+- Applied custon mask to assets pre-import
+
+## [v0.3.7-canary] - 2026-11-12
+
+- Added Defect Art
+- Replaced unusable Art
+
 ## [v0.3.6] - 2026-09-19
 
 - Fixed a bug where some cards with alternate arts that depend on the card's owner existing throwing errors in the compendium
