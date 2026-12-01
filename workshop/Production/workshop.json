@@ -1,18 +1,6 @@
 ﻿{
   "title": "Rixian's MSPain",
-  "changeNote": "Full release of Defect & Compatibility with v0.114.0",
-  "visibility": "unlisted",
-  "tags": [
-    "Configurable",
-    "Challenge",
-    "Cosmetics",
-    "Art Pack",
-    "Full Art",
-    "Art",
-    "Rixian",
-    "Avo",
-    "TekExplorer"
-  ],
+  "changeNote": "Added 2 missing(placeholder cards",
   "dependencies": [3737335127],
   "minBranch": "public-beta",
   "maxBranch": "public-beta"
