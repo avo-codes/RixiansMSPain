@@ -56,6 +56,11 @@ internal class MyModConfig : SimpleModConfig
     //    [ConfigIgnore] public static bool UseBetaSoulArt => false;
 #endif
 
+    [ConfigSection("Support for in-combat changes")]
+    public static bool SupportFranticEscape { get; set; } = false;
+    public static bool SupportReplay { get; set; } = false;
+
+
     [ConfigSection("Card UI (Cheating)")]
     public static bool HideTitle { get; set; } = true;
     public static bool HideTitleBanner { get; set; } = true;
@@ -66,8 +71,5 @@ internal class MyModConfig : SimpleModConfig
     public static bool HideStars { get; set; } = true;
     public static bool HideType { get; set; } = true;
     public static bool HideTooltips { get; set; } = true;
-
-    [ConfigSection("Exclusions (Cheating)")]
-    public static bool ExcludeFranticEscape { get; set; } = false;
 
 }

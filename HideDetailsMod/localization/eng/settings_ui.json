@@ -15,8 +15,11 @@
 
   "HIDEDETAILSMOD-SHOW_CREDITS_TOOLTIP.title": "Show credits tooltip",
 
-  "HIDEDETAILSMOD-EXCLUDE_FRANTIC_ESCAPE.title": "Exclude Frantic Escape",
-  "HIDEDETAILSMOD-EXCLUDE_FRANTIC_ESCAPE.desc": "Enable this if you want to be able to see the energy cost of Frantic Escapes",
+  "HIDEDETAILSMOD-SUPPORT_FRANTIC_ESCAPE.title": "Support Frantic Escape",
+  "HIDEDETAILSMOD-SUPPORT_FRANTIC_ESCAPE.desc": "Enable this if you want to be able to see the energy cost of Frantic Escapes",
+
+  "HIDEDETAILSMOD-SUPPORT_REPLAY.title": "Support Replay",
+  "HIDEDETAILSMOD-SUPPORT_REPLAY.desc": "Enable this if you want to be able to see replay effect on cards",
 
   "HIDEDETAILSMOD-USE_BETA_SHIV_ART.title": "Use Beta Shiv Art",
   "HIDEDETAILSMOD-USE_BETA_SHIV_ART.desc": "This switches the Shiv art to the one originally submitted prior to some complaints",
