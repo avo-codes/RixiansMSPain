@@ -9,6 +9,7 @@ All notable changes to this project will be documented in this file.
 - fixed dowsing not counting down
 - fix Initation Learning credit
 - play sounds once per run
+- toggleable support for replay
 
 ## [v0.4.0] - 2026-11-30
 

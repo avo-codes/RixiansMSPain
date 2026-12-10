@@ -2,7 +2,7 @@
   "title": "Rixian's MSPain (Canary) (Not stalled)",
   "description": "Playtest version of 'Rixian's MSPain'",
   "visibility": "unlisted",
-  "changeNote": "Release 4.0 - Defect",
+  "changeNote": "Defect Fixes and Alt art",
   "tags": [],
   "dependencies": [3737335127],
   "minBranch": "public-beta",
