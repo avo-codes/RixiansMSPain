@@ -25,7 +25,7 @@ public class BeamCellArt : AlternateCardArt<BeamCell>
     static class BeamCellArtPatch
     {
         [HarmonyPrefix]
-        static void BeforeHandDrawLate(AbstractModel __instance, Player player, PlayerChoiceContext choiceContext, ICombatState combatState)
+        static void BeforeHandDrawLate(AbstractModel __instance)
         {
             if (__instance is not BeamCell card) return;
             Rng rng = Rng.Chaotic;

@@ -29,7 +29,7 @@ All notable changes to this project will be documented in this file.
 - reverted shader masking
 - re-mask animated cards
 - fixed synchonize tracking totel, not unique orbs
--  fixed claw 18 nit showing up
+- fixed claw 18 not showing up
 - add more sfx voicelines
 - Machine Lerning power icon replaced
 - added new event cards
