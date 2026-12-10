@@ -2,12 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
-## [v0.4.1] - TBD
+## [v0.4.1] - 2026-12-10
 
 - fixed Synchronize showing alt art in rewards
 - added Beam Cell alt art
 - fixed dowsing not counting down
 - fix Initation Learning credit
+- play sounds once per run
 
 ## [v0.4.0] - 2026-11-30
 
