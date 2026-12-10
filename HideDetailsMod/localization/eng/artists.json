@@ -186,7 +186,7 @@
     "defect.hyperbeam":  "aquaraine",
     "defect.ice_lance":  "d4vidthegoli4th",
     "defect.ignition":  "themcfallenangel",
-    "defect.imitation_learning":  "textures404",
+    "defect.imitation_learning":  "trixy72_",
     "defect.iteration":  "oofinator800",
     "defect.leap":  "seapixxel",
     "defect.lightning_rod":  "dinolord919",
@@ -685,5 +685,6 @@
     "necrobinder.devour_life":  "deemeeart",
     "token.amnesia":  "rixian",
     "event.mighty_weapon":  "juliee28",
-    "silent.sidestep":  "plsmoviemaker"
+    "silent.sidestep":  "plsmoviemaker",
+    "defect.beam_cell_beam":  "fishstickmystic"
 }

@@ -2,7 +2,16 @@
 
 All notable changes to this project will be documented in this file.
 
-## [v0.4.0-canary] - 2026-11-30
+## [v0.4.1] - 2026-12-10
+
+- fixed Synchronize showing alt art in rewards
+- added Beam Cell alt art
+- fixed dowsing not counting down
+- fix Initation Learning credit
+- play sounds once per run
+- toggleable support for replay
+
+## [v0.4.0] - 2026-11-30
 
 - full release of Defect!
 - compatibility with v0.114.0

@@ -16,7 +16,7 @@ public class SynchronizeArt : AlternateCardArt<Synchronize>
     public override CardImg? Get(Synchronize card)
     {
         var state  = card.Owner.PlayerCombatState;
-        if (state == null) return null;
+        if (state == null || card.IsInCardRewardScreen) return null;
 
         var unique_orbs = new HashSet<ModelId>();
 

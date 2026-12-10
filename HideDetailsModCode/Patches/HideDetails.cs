@@ -16,10 +16,23 @@ internal class HideDetailsPatch
 {
     [HarmonyPostfix]
     [HarmonyPatch(typeof(NCard), nameof(NCard.UpdateEnergyCostVisuals))]
-    internal static void MakeEnergyInvisible(ref NCard __instance, ref TextureRect ____energyIcon)
+    internal static void MakeEnergyInvisible(ref NCard __instance, ref TextureRect ____energyIcon, MegaLabel ____energyLabel)
     {
-        bool FranticEscapeExclusion = MyModConfig.ExcludeFranticEscape && __instance.Model is FranticEscape;
-        if (!MyModConfig.HideEnergy || FranticEscapeExclusion) return;
+        bool useFranticEscapeExclusion = MyModConfig.SupportFranticEscape && __instance.Model is FranticEscape;
+        if (!MyModConfig.HideEnergy || useFranticEscapeExclusion) return;
+
+        if (MyModConfig.SupportReplay && (__instance.Model != null))
+        {
+            var replay = __instance.Model.BaseReplayCount;
+
+            if (replay > 0)
+            {
+                ____energyLabel.SetTextAutoSize("x" + (replay + 1).ToString());
+                ____energyIcon.Visible = true;
+                return;
+            }
+        }
+
         ____energyIcon.Visible = false;
     }
 
@@ -103,6 +116,7 @@ internal class HideDetailsPatch
         {
             if (__instance == null) return;
             if (!MyModConfig.HideTitle) return;
+            if (__instance is DingyDagger) return;
             __result = FormattedText(__instance);
         }
 
