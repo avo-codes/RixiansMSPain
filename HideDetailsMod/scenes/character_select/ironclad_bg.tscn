@@ -1,46 +1,181 @@
-[gd_scene load_steps=2 format=3 ]
+[gd_scene load_steps=16 format=3 uid="uid://drx40t3yr48hp"]
 
-[ext_resource type="Texture2D" path="res://HideDetailsMod/images/character_select/ironclad/ironswole-deemeeart_test.png" id="1_sjlag"]
+[ext_resource type="Texture2D" uid="uid://bmwxxlyppg4yj" path="res://HideDetailsMod/images/character_select/ironclad/IronSwole_Background_5120x2160_with_wiggle_room_100pxEachDirection.png" id="1_kyhh2"]
+[ext_resource type="Texture2D" uid="uid://6mdn0ttnvhu8" path="res://HideDetailsMod/images/character_select/ironclad/IronSwole_BackgroundElement_Right.png" id="2_7vbuj"]
+[ext_resource type="Texture2D" uid="uid://ttn5m8lx8hce" path="res://HideDetailsMod/images/character_select/ironclad/IronSwole_BackgroundElement_Left.png" id="3_uasel"]
+[ext_resource type="Texture2D" uid="uid://do4jphrkcsbc6" path="res://HideDetailsMod/images/character_select/ironclad/IronSwole_Arm_Behind.png" id="4_0a7lr"]
+[ext_resource type="Texture2D" uid="uid://bbtptkbwqvxaq" path="res://HideDetailsMod/images/character_select/ironclad/IronSwole_DeemeeArt_Signature.png" id="4_aycod"]
+[ext_resource type="Texture2D" uid="uid://b7gtl7gvi5tfc" path="res://images/vfx/short_grain_rice_particle.png" id="4_cg5cs"]
+[ext_resource type="Texture2D" uid="uid://b72mj3cao7go2" path="res://images/vfx/short_rice_no_glow_particle.png" id="5_fxeui"]
+[ext_resource type="Texture2D" uid="uid://db0m25d3c0ltk" path="res://HideDetailsMod/images/character_select/ironclad/IronSwole_Abdomen.png" id="5_ntumk"]
+[ext_resource type="Texture2D" uid="uid://uycbwtedyis2" path="res://HideDetailsMod/images/character_select/ironclad/IronSwole_Head.png" id="6_kgd3u"]
+[ext_resource type="Texture2D" uid="uid://c625lch047cd6" path="res://HideDetailsMod/images/character_select/ironclad/IronSwole_Pecks.png" id="7_hieu1"]
+[ext_resource type="Texture2D" uid="uid://bldsoy631hehl" path="res://HideDetailsMod/images/character_select/ironclad/IronSwole_Front_Arm_and_Blade.png" id="8_aycod"]
+[ext_resource type="Texture2D" uid="uid://b1tm8f0hgnhpi" path="res://HideDetailsMod/images/character_select/ironclad/IronSwole_Ornament.png" id="10_iqjve"]
 
-[node name="Control" type="Control"]
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_l84cy"]
+
+[sub_resource type="Gradient" id="Gradient_fnicy"]
+offsets = PackedFloat32Array(0, 0.178337, 0.573304, 1)
+colors = PackedColorArray(0.913725, 0.313726, 0.227451, 0, 0.913725, 0.313726, 0.227451, 1, 0.827451, 0.411765, 0.258824, 1, 0, 0, 0, 1)
+
+[sub_resource type="Gradient" id="Gradient_w0doc"]
+offsets = PackedFloat32Array(0, 0.178337, 1)
+colors = PackedColorArray(0.913725, 0.313726, 0.227451, 0, 0, 0, 0, 1, 0, 0, 0, 1)
+
+[node name="DefectBg" type="Control"]
+material = SubResource("CanvasItemMaterial_l84cy")
 layout_mode = 3
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-pivot_offset = Vector2(960, 540)
-
-[node name="IroncladBg" type="Control" parent="."]
-layout_mode = 1
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-pivot_offset = Vector2(960, 540)
-
-[node name="TextureRect" type="TextureRect" parent="IroncladBg"]
-layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
 offset_left = -960.0
-offset_top = -540.0
-offset_right = 960.0
-offset_bottom = 540.0
+offset_top = -521.0
+offset_right = 1600.0
+offset_bottom = 679.0
 grow_horizontal = 2
 grow_vertical = 2
-texture = ExtResource("1_sjlag")
+pivot_offset = Vector2(1280, 600)
+
+[node name="Background" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 136.0
+offset_top = -27.0
+offset_right = 2022.2222
+offset_bottom = 1034.0
+texture = ExtResource("1_kyhh2")
+expand_mode = 1
+
+[node name="BGL" type="TextureRect" parent="Background"]
+layout_mode = 0
+offset_right = 934.0
+offset_bottom = 1076.0
+texture = ExtResource("3_uasel")
+expand_mode = 4
+stretch_mode = 4
+
+[node name="BGR" type="TextureRect" parent="Background"]
+layout_mode = 0
+offset_left = 1537.0
+offset_top = -10.0
+offset_right = 2898.0
+offset_bottom = 1085.0
+texture = ExtResource("2_7vbuj")
 expand_mode = 2
 stretch_mode = 4
 
-[node name="LinkButton" type="LinkButton" parent="IroncladBg"]
+[node name="InstaArt" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 1789.0
+offset_top = 883.0
+offset_right = 1900.0
+offset_bottom = 994.0
+texture = ExtResource("4_aycod")
+expand_mode = 2
+stretch_mode = 4
+
+[node name="InstaLink" type="LinkButton" parent="InstaArt"]
+visible = false
+layout_mode = 0
+offset_left = 2.0
+offset_top = 8.0
+offset_right = 96.0
+offset_bottom = 106.0
+uri = "https://www.instagram.com/deemeeart/"
+
+[node name="ArmBG" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 834.0
+offset_top = 213.0
+offset_right = 1499.0
+offset_bottom = 569.0
+texture = ExtResource("4_0a7lr")
+expand_mode = 2
+stretch_mode = 4
+
+[node name="Head" type="TextureRect" parent="ArmBG"]
 process_mode = 4
 layout_mode = 0
-offset_left = 296.0
-offset_top = 61.0
-offset_right = 832.0
-offset_bottom = 117.0
-uri = "https://ignitionart.carrd.co/"
+offset_left = 589.0
+offset_top = -111.0
+offset_right = 880.0
+offset_bottom = 159.0
+texture = ExtResource("6_kgd3u")
+expand_mode = 2
+stretch_mode = 4
+
+[node name="Torso" type="TextureRect" parent="ArmBG/Head"]
+layout_mode = 0
+offset_left = -292.0
+offset_top = 177.0
+offset_right = 543.0
+offset_bottom = 995.0
+texture = ExtResource("5_ntumk")
+expand_mode = 2
+stretch_mode = 4
+
+[node name="Pecs" type="TextureRect" parent="ArmBG/Head/Torso"]
+layout_mode = 0
+offset_left = -61.0
+offset_top = 26.0
+offset_right = 700.0
+offset_bottom = 558.0
+texture = ExtResource("7_hieu1")
+expand_mode = 2
+stretch_mode = 4
+
+[node name="ArmFG" type="TextureRect" parent="ArmBG/Head/Torso"]
+layout_mode = 0
+offset_left = -155.0
+offset_top = -287.0
+offset_right = 849.0
+offset_bottom = 693.0
+texture = ExtResource("8_aycod")
+expand_mode = 2
+stretch_mode = 4
+
+[node name="Border" type="TextureRect" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 175.0
+offset_top = 165.0
+offset_right = 780.0
+offset_bottom = 596.0
+texture = ExtResource("10_iqjve")
+expand_mode = 2
+stretch_mode = 5
+
+[node name="ash2" type="CPUParticles2D" parent="."]
+position = Vector2(-14, 1163)
+amount = 20
+texture = ExtResource("4_cg5cs")
+lifetime = 15.0
+preprocess = 15.0
+local_coords = true
+emission_shape = 3
+emission_rect_extents = Vector2(800, 500)
+gravity = Vector2(50, -27)
+orbit_velocity_max = 0.03
+radial_accel_max = 1.0
+angle_max = 353.6
+scale_amount_max = 4.0
+color_ramp = SubResource("Gradient_fnicy")
+
+[node name="ash3" type="CPUParticles2D" parent="."]
+position = Vector2(145, 1163)
+amount = 20
+texture = ExtResource("5_fxeui")
+lifetime = 15.0
+preprocess = 15.0
+local_coords = true
+emission_shape = 3
+emission_rect_extents = Vector2(800, 500)
+gravity = Vector2(50, -27)
+orbit_velocity_max = 0.03
+radial_accel_max = 1.0
+angle_max = 353.6
+scale_amount_max = 2.0
+color = Color(1, 1, 1, 0.611765)
+color_ramp = SubResource("Gradient_w0doc")
