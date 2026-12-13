@@ -2,6 +2,16 @@
 
 All notable changes to this project will be documented in this file.
 
+## [v0.4.2-canary]
+
+- ironclad art
+- offering alt art
+- bully alt art
+- amnesia art
+- ashen strike alt art
+- anger alt art
+- dominate alt art
+
 ## [v0.4.1] - 2026-12-10
 
 - fixed Synchronize showing alt art in rewards
