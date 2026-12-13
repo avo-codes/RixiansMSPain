@@ -1,5 +1,3 @@
-using System.Data;
-using MegaCrit.Sts2.Core.Logging;
 using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Models.Cards;
 namespace HideDetailsMod.HideDetailsModCode.AlternateArts.Cards;
