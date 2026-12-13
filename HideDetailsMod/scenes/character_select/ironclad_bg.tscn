@@ -1,4 +1,4 @@
-[gd_scene load_steps=16 format=3 uid="uid://drx40t3yr48hp"]
+[gd_scene load_steps=17 format=3 uid="uid://drx40t3yr48hp"]
 
 [ext_resource type="Texture2D" uid="uid://bmwxxlyppg4yj" path="res://HideDetailsMod/images/character_select/ironclad/IronSwole_Background_5120x2160_with_wiggle_room_100pxEachDirection.png" id="1_kyhh2"]
 [ext_resource type="Texture2D" uid="uid://6mdn0ttnvhu8" path="res://HideDetailsMod/images/character_select/ironclad/IronSwole_BackgroundElement_Right.png" id="2_7vbuj"]
@@ -6,6 +6,7 @@
 [ext_resource type="Texture2D" uid="uid://do4jphrkcsbc6" path="res://HideDetailsMod/images/character_select/ironclad/IronSwole_Arm_Behind.png" id="4_0a7lr"]
 [ext_resource type="Texture2D" uid="uid://bbtptkbwqvxaq" path="res://HideDetailsMod/images/character_select/ironclad/IronSwole_DeemeeArt_Signature.png" id="4_aycod"]
 [ext_resource type="Texture2D" uid="uid://b7gtl7gvi5tfc" path="res://images/vfx/short_grain_rice_particle.png" id="4_cg5cs"]
+[ext_resource type="Script" uid="uid://cumfxjh4clb23" path="res://HideDetailsModCode/Scenes/CharacterSelect/IroncladBg.cs" id="5_0a7lr"]
 [ext_resource type="Texture2D" uid="uid://b72mj3cao7go2" path="res://images/vfx/short_rice_no_glow_particle.png" id="5_fxeui"]
 [ext_resource type="Texture2D" uid="uid://db0m25d3c0ltk" path="res://HideDetailsMod/images/character_select/ironclad/IronSwole_Abdomen.png" id="5_ntumk"]
 [ext_resource type="Texture2D" uid="uid://uycbwtedyis2" path="res://HideDetailsMod/images/character_select/ironclad/IronSwole_Head.png" id="6_kgd3u"]
@@ -75,6 +76,7 @@ offset_bottom = 994.0
 texture = ExtResource("4_aycod")
 expand_mode = 2
 stretch_mode = 4
+script = ExtResource("5_0a7lr")
 
 [node name="InstaLink" type="LinkButton" parent="InstaArt"]
 visible = false
@@ -86,6 +88,7 @@ offset_bottom = 106.0
 uri = "https://www.instagram.com/deemeeart/"
 
 [node name="ArmBG" type="TextureRect" parent="."]
+unique_name_in_owner = true
 layout_mode = 0
 offset_left = 834.0
 offset_top = 213.0
@@ -95,43 +98,47 @@ texture = ExtResource("4_0a7lr")
 expand_mode = 2
 stretch_mode = 4
 
-[node name="Head" type="TextureRect" parent="ArmBG"]
+[node name="Head" type="TextureRect" parent="."]
+unique_name_in_owner = true
 process_mode = 4
 layout_mode = 0
-offset_left = 589.0
-offset_top = -111.0
-offset_right = 880.0
-offset_bottom = 159.0
+offset_left = 1423.0
+offset_top = 102.0
+offset_right = 1714.0
+offset_bottom = 372.0
 texture = ExtResource("6_kgd3u")
 expand_mode = 2
 stretch_mode = 4
 
-[node name="Torso" type="TextureRect" parent="ArmBG/Head"]
+[node name="Torso" type="TextureRect" parent="."]
+unique_name_in_owner = true
 layout_mode = 0
-offset_left = -292.0
-offset_top = 177.0
-offset_right = 543.0
-offset_bottom = 995.0
+offset_left = 1082.0
+offset_top = 285.0
+offset_right = 1917.0
+offset_bottom = 1103.0
 texture = ExtResource("5_ntumk")
 expand_mode = 2
 stretch_mode = 4
 
-[node name="Pecs" type="TextureRect" parent="ArmBG/Head/Torso"]
+[node name="Pecs" type="TextureRect" parent="."]
+unique_name_in_owner = true
 layout_mode = 0
-offset_left = -61.0
-offset_top = 26.0
-offset_right = 700.0
-offset_bottom = 558.0
+offset_left = 1070.0
+offset_top = 305.0
+offset_right = 1831.0
+offset_bottom = 837.0
 texture = ExtResource("7_hieu1")
 expand_mode = 2
 stretch_mode = 4
 
-[node name="ArmFG" type="TextureRect" parent="ArmBG/Head/Torso"]
+[node name="ArmFG" type="TextureRect" parent="."]
+unique_name_in_owner = true
 layout_mode = 0
-offset_left = -155.0
-offset_top = -287.0
-offset_right = 849.0
-offset_bottom = 693.0
+offset_left = 976.0
+offset_top = -8.0
+offset_right = 1980.0
+offset_bottom = 972.0
 texture = ExtResource("8_aycod")
 expand_mode = 2
 stretch_mode = 4
@@ -139,9 +146,9 @@ stretch_mode = 4
 [node name="Border" type="TextureRect" parent="."]
 unique_name_in_owner = true
 layout_mode = 0
-offset_left = 175.0
+offset_left = 172.0
 offset_top = 165.0
-offset_right = 780.0
+offset_right = 777.0
 offset_bottom = 596.0
 texture = ExtResource("10_iqjve")
 expand_mode = 2
