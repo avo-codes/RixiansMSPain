@@ -2,7 +2,7 @@
 
 All notable changes to this project will be documented in this file.
 
-## [v0.4.2-canary]
+## [v0.4.2-canary] - 2026-12-13
 
 - ironclad art
 - offering alt art
