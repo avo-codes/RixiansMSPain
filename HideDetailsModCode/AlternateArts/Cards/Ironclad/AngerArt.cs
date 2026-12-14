@@ -22,6 +22,7 @@ public class AngerArt : AlternateCardArt<Anger>
 
         return numAnger switch
         {
+            0 => null,
             1 => null,
             2 => Anger1,
             3 => Anger2,

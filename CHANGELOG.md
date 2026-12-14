@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [v0.4.3-canary]
+
+- added double energy SFX
+- fixed anger art when none in hand
+
 ## [v0.4.2-canary] - 2026-12-13
 
 - ironclad art
