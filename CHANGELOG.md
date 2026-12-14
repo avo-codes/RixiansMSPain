@@ -6,6 +6,9 @@ All notable changes to this project will be documented in this file.
 
 - added double energy SFX
 - fixed anger art when none in hand
+- giant rock fixed
+- mind rot ironclad
+- blight strike re-masked
 
 ## [v0.4.2-canary] - 2026-12-13
 
