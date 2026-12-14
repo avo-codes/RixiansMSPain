@@ -9,6 +9,9 @@ All notable changes to this project will be documented in this file.
 - giant rock fixed
 - mind rot ironclad
 - blight strike re-masked
+- use updated uppercut art
+- added bully upgrade
+- artist credits
 
 ## [v0.4.2-canary] - 2026-12-13
 
