@@ -14,6 +14,7 @@ All notable changes to this project will be documented in this file.
 - artist credits
 - added genetic algo alt art
 - added new alignment art
+- fixed gray borders in atlas packing
 
 ## [v0.4.2-canary] - 2026-12-13
 
