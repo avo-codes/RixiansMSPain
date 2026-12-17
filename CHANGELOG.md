@@ -12,6 +12,7 @@ All notable changes to this project will be documented in this file.
 - use updated uppercut art
 - added bully upgrade
 - artist credits
+- added genetic algo alt art
 
 ## [v0.4.2-canary] - 2026-12-13
 
