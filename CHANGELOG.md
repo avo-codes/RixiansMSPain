@@ -2,7 +2,7 @@
 
 All notable changes to this project will be documented in this file.
 
-## [v0.4.3-canary]
+## [v0.4.3-canary] 2026-12-17 RC1
 
 - added double energy SFX
 - fixed anger art when none in hand
@@ -18,7 +18,6 @@ All notable changes to this project will be documented in this file.
 - changed base luminescence to upgraded art
 - added tutor
 - added inflame alt art
-- 
 
 ## [v0.4.2-canary] - 2026-12-13
 
