@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## [v0.4.4-canary] RC2
+
+- fix alignment alignment
+- added vicious slideshow
+- replace shrug it off art
+- 
+
 ## [v0.4.3-canary] 2026-12-17 RC1
 
 - added double energy SFX

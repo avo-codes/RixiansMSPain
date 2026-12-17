@@ -2,7 +2,7 @@
   "title": "Rixian's MSPain (Canary) (Not stalled)",
   "description": "Playtest version of 'Rixian's MSPain'",
   "visibility": "unlisted",
-  "changeNote": "First Ironclad Playtest",
+  "changeNote": "Ironclad RC1",
   "tags": [],
   "dependencies": [3737335127],
   "minBranch": "public-beta",

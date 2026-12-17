@@ -6,7 +6,7 @@ namespace HideDetailsMod.HideDetailsModCode.AlternateArts.Cards;
 
 class AlignmentArt : AlternateCardArt<Alignment>
 {
-    internal static float AlignmentRotationDegrees => -15f;
+    internal static float AlignmentRotationDegrees => -360f / 16f;
 
     public override CardImg? Get(Alignment card) => null;
 
