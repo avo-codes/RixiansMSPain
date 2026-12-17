@@ -646,8 +646,8 @@
     "token.disintegration":  "fimmy10",
     "token.fuel":  "pepper_nutz",
     "token.fuel_blood":  "pepper_nutz",
+    "token.luminesce_beta":  "theone360",
     "token.luminesce":  "theone360",
-    "token.luminesce_plus":  "theone360",
     "token.luminesce_plus.vfx":  "tekexplorer",
     "token.mind_rot":  ".mrwalrus21",
     "token.mind_rot_defect":  ".mrwalrus21",
@@ -764,6 +764,7 @@
     "ironclad.infernal_blade":  "r4t_machine.",
     "ironclad.inferno":  "solideryx",
     "ironclad.inflame":  "fr4cto1968_51390",
+    "ironclad.inflame_wilson":  "3boiledpotatoes",
     "ironclad.iron_wave":  "rewemberwind",
     "ironclad.iron_wave_plus":  "rewemberwind",
     "ironclad.juggernaut":  "tiago_8484",
@@ -853,5 +854,6 @@
     "ironclad.dominate_vantom":  "fraicheflamme",
     "ironclad.dominate_waterfall_giant":  "fraicheflamme",
     "defect.genetic_algorithm_souls_power": "fahad__abdullah",
-    "regent.alignment": "trixy72_"
+    "regent.alignment": "trixy72_",
+    "regent.tutor": "fraicheflamme"
 }

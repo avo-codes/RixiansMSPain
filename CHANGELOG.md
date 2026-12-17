@@ -15,6 +15,10 @@ All notable changes to this project will be documented in this file.
 - added genetic algo alt art
 - added new alignment art
 - fixed gray borders in atlas packing
+- changed base luminescence to upgraded art
+- added tutor
+- added inflame alt art
+- 
 
 ## [v0.4.2-canary] - 2026-12-13
 
