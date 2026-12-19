@@ -2,6 +2,10 @@
 
 All notable changes to this project will be documented in this file.
 
+## [v0.5.0] 2026-12-20
+
+- full ironclad relase
+
 ## [v0.4.4-canary] 2026-12-19 RC2
 
 - fix alignment alignment
@@ -9,6 +13,7 @@ All notable changes to this project will be documented in this file.
 - replace shrug it off art
 - add final ashen strike alt art
 - added ironclad character select art
+- added pacts end art
 
 ## [v0.4.3-canary] 2026-12-17 RC1
 
