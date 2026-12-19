@@ -6,7 +6,7 @@ namespace HideDetailsMod.HideDetailsModCode.AlternateArts.Cards.Token;
 
 public class MindRotArt : AlternateCardArt<MindRot>
 {
-    static private readonly CardImg RotIronclad = new("token/mind_rot");
+    static private readonly CardImg RotIronclad = new("token/mind_rot_ironclad");
     static private readonly CardImg RotSilent = new("token/mind_rot");
     static private readonly CardImg RotRegent = new("token/mind_rot_regent");
     static private readonly CardImg RotNecrobinder = new("token/mind_rot_necrobinder");
@@ -15,7 +15,7 @@ public class MindRotArt : AlternateCardArt<MindRot>
     {
         return card.Owner?.Character switch
         {
-            Characters.Ironclad => RotIronclad, // TODO: ironclad mind rot
+            Characters.Ironclad => RotIronclad,
             Characters.Silent => RotSilent, // TODO: silent mind rot
             Characters.Regent => RotRegent,
             Characters.Necrobinder => RotNecrobinder,

@@ -24,8 +24,8 @@ def apply_mask_recursively(path):
                 print("skipped: " + full_path)
 
 # Specify the root asset directory path
-directory_path = '../HideDetailsMod/artist_assets/'
-#path = '../HideDetailsMod/images/cards/otsy_dance.spritesheet.png'
+# directory_path = '../HideDetailsMod/artist_assets/ironclad/offering_earring.png'
+path = '../HideDetailsMod/artist_assets/ironclad/offering_earrings.png'
 
-apply_mask_recursively(directory_path)
-#mask_image(path, './osty_dance_mask.png')
+#apply_mask_recursively(directory_path)
+mask_image(path)

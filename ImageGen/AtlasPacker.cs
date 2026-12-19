@@ -272,7 +272,7 @@ public class AtlasPacker
 
                         using var font = new Font(hdr.FontFamily, hdr.FontSize, hdr.Bold ? FontStyle.Bold : FontStyle.Regular, GraphicsUnit.Pixel);
                         using var normalBrush = new SolidBrush(hdr.GetNormalColor());
-                        using var gridPen = new Pen(Color.FromArgb(40, 255, 255, 255), 1);
+                        using var gridPen = new Pen(Color.FromArgb(0, 255, 255, 255), 1);
 
                         for (int i = 0; i < page.Items.Count; i++)
                         {

@@ -26,16 +26,9 @@ public partial class MainFile : Node
 
     public static Logger Logger { get; } = new(ModId, LogType.Generic);
     public static AutoModAudio Audio { get; } = new("res://HideDetailsMod/audio");
-#if DEBUG 
+
     public static bool DefectSetActive => true;
-    public static bool IroncladSetActive => false;
-#elif CANARY
-    public static bool DefectSetActive => Mod.version?.Minor >= 3;
-    public static bool IroncladSetActive => Mod.version?.Minor >= 4;
-#else 
-    public static bool DefectSetActive => Mod.version?.Minor >= 4;
-    public static bool IroncladSetActive => Mod.version?.Minor >= 5;
-#endif 
+    public static bool IroncladSetActive => true;
 
     static public bool? IsV107
     {

@@ -1,6 +1,6 @@
 ﻿{
   "title": "Rixian's MSPain",
-  "changeNote": "Defect Fixes and Alt art",
+  "changeNote": "Ironclad release",
   "dependencies": [3737335127],
   "minBranch": "public-beta",
   "maxBranch": "public-beta"

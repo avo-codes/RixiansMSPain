@@ -2,6 +2,46 @@
 
 All notable changes to this project will be documented in this file.
 
+## [v0.5.0] 2026-12-20
+
+- full ironclad relase
+
+## [v0.4.4-canary] 2026-12-19 RC2
+
+- fix alignment alignment
+- added vicious slideshow
+- replace shrug it off art
+- add final ashen strike alt art
+- added ironclad character select art
+- added pacts end art
+
+## [v0.4.3-canary] 2026-12-17 RC1
+
+- added double energy SFX
+- fixed anger art when none in hand
+- giant rock fixed
+- mind rot ironclad
+- blight strike re-masked
+- use updated uppercut art
+- added bully upgrade
+- artist credits
+- added genetic algo alt art
+- added new alignment art
+- fixed gray borders in atlas packing
+- changed base luminescence to upgraded art
+- added tutor
+- added inflame alt art
+
+## [v0.4.2-canary] - 2026-12-13
+
+- ironclad art
+- offering alt art
+- bully alt art
+- amnesia art
+- ashen strike alt art
+- anger alt art
+- dominate alt art
+
 ## [v0.4.1] - 2026-12-10
 
 - fixed Synchronize showing alt art in rewards
@@ -29,7 +69,7 @@ All notable changes to this project will be documented in this file.
 - reverted shader masking
 - re-mask animated cards
 - fixed synchonize tracking totel, not unique orbs
--  fixed claw 18 nit showing up
+- fixed claw 18 not showing up
 - add more sfx voicelines
 - Machine Lerning power icon replaced
 - added new event cards
