@@ -4,9 +4,14 @@ namespace HideDetailsMod.HideDetailsModCode.AlternateArts.Cards.Ironclad;
 
 public class AshenStrikeArt : AlternateCardArt<AshenStrike>
 {
+//    static CardImg Base { get; } = new("ironclad/ashen_strike");
     static CardImg Exausted_1 { get; } = new("ironclad/ashen_strike_1");
     static CardImg Exausted_5 { get; } = new("ironclad/ashen_strike_5");
     static CardImg Lethal { get; } = new("ironclad/ashen_strike_lethal");
+//    static CardImg Base_Plus { get; } = new("ironclad/ashen_strike");
+    static CardImg Exausted_1_Plus { get; } = new("ironclad/ashen_strike_plus_1");
+    static CardImg Exausted_5_Plus { get; } = new("ironclad/ashen_strike_plus_5");
+    static CardImg Lethal_Plus { get; } = new("ironclad/ashen_strike_plus_lethal");
 
 
     public override CardImg? Get(AshenStrike card)
@@ -20,17 +25,16 @@ public class AshenStrikeArt : AlternateCardArt<AshenStrike>
         if (Target != null)
         {
             decimal damage = card.DynamicVars.CalculatedDamage.PreviewValue;
-            if (damage.CompareTo(new decimal(Target.MaxHp)) >= 0) return Lethal;
+            if (damage.CompareTo(new decimal(Target.MaxHp)) >= 0)
+                return card.IsUpgraded ? Lethal_Plus : Lethal;
         }
  
-        return card.Owner.PlayerCombatState.ExhaustPile.Cards.Count switch
+
+        switch (card.Owner.PlayerCombatState.ExhaustPile.Cards.Count)
         {
-            0 => null,
-            1 => Exausted_1,
-            2 => Exausted_1,
-            3 => Exausted_1,
-            4 => Exausted_1,
-            _ => Exausted_5,
-        };
+            case 0: return null;
+            case > 0 and < 5: return card.IsUpgraded ? Exausted_1_Plus : Exausted_1;
+            default: return card.IsUpgraded ? Exausted_5_Plus : Exausted_5;
+        }
     }
 }
