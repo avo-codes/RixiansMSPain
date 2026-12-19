@@ -7,7 +7,7 @@ All notable changes to this project will be documented in this file.
 - fix alignment alignment
 - added vicious slideshow
 - replace shrug it off art
-- 
+- add final ashen strike alt art
 
 ## [v0.4.3-canary] 2026-12-17 RC1
 
