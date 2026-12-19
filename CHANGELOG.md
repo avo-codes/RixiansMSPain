@@ -2,7 +2,7 @@
 
 All notable changes to this project will be documented in this file.
 
-## [v0.4.4-canary] RC2
+## [v0.4.4-canary] 2026-12-19 RC2
 
 - fix alignment alignment
 - added vicious slideshow
