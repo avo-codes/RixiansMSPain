@@ -13,7 +13,7 @@ public class AshenStrikeArt : AlternateCardArt<AshenStrike>
     {
         if (card == null || card.IsInCardRewardScreen ||
         card.Owner == null || card.Owner.PlayerCombatState == null ||
-        card.Owner.PlayerCombatState.ExhaustPile == null || card.IsInCardRewardScreen) return null;
+        card.Owner.PlayerCombatState.ExhaustPile == null) return null;
 
         var Target = card.Node?._previewTarget ?? card.CurrentTarget;
 
