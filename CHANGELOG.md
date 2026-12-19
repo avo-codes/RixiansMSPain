@@ -8,6 +8,7 @@ All notable changes to this project will be documented in this file.
 - added vicious slideshow
 - replace shrug it off art
 - add final ashen strike alt art
+- added ironclad character select art
 
 ## [v0.4.3-canary] 2026-12-17 RC1
 

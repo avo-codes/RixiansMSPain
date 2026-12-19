@@ -5,7 +5,7 @@ namespace HideDetailsMod.HideDetailsModCode.Scenes.CharacterSelect;
 public partial class IroncladBg  : Control
 {
     [Export]
-	private float speed = 0.5f;
+	private float speed = 0.75f;
 
     private float angle = 0.0f;
 
@@ -67,7 +67,7 @@ public partial class IroncladBg  : Control
     {
         angle += speed * (float)delta;
         
-        Breath(pecs, pecsCenterPoint, Offsets[1], -5f);
+        Breath(pecs, pecsCenterPoint, Offsets[1], -7.5f);
         Breath(armBg, armBgCenterPoint, Offsets[0]);
         Breath(armFg, armFgCenterPoint, Offsets[0]);
         Breath(head, headCenterPoint, Offsets[2], 0f, -5f);
